@@ -261,6 +261,7 @@
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1652-defuse-the-bomb](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1652-defuse-the-bomb/) | Easy |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
 | [3411-maximum-subarray-with-equal-products](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3411-maximum-subarray-with-equal-products/) | Easy |
 ## String
@@ -279,6 +280,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
