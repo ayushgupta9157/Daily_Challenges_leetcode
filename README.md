@@ -219,6 +219,7 @@
 | [0219-contains-duplicate-ii](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/0219-contains-duplicate-ii/) | Easy |
 | [0496-next-greater-element-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/0496-next-greater-element-i/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -263,6 +264,7 @@
 | [1208-get-equal-substrings-within-budget](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1208-get-equal-substrings-within-budget/) | Medium |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold/) | Medium |
 | [1652-defuse-the-bomb](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1652-defuse-the-bomb/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3191-minimum-operations-to-make-binary-array-elements-equal-to-one-i/) | Medium |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
 | [3364-minimum-positive-sum-subarray](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3364-minimum-positive-sum-subarray/) | Easy |
@@ -282,6 +284,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1614-maximum-nesting-depth-of-the-parentheses/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1844-replace-all-digits-with-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1844-replace-all-digits-with-characters/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
@@ -334,6 +337,7 @@
 | ------- | ------- |
 | [0169-majority-element](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/0169-majority-element/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
+| [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 ## Boyer–Moore Majority Vote Algorithm
