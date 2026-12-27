@@ -137,6 +137,7 @@
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 | [3875-construct-uniform-parity-array-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3875-construct-uniform-parity-array-i/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -264,6 +265,7 @@
 | [3360-stone-removal-game](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3360-stone-removal-game/) | Easy |
 | [3498-reverse-degree-of-a-string](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3498-reverse-degree-of-a-string/) | Easy |
 | [3842-toggle-light-bulbs](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3842-toggle-light-bulbs/) | Easy |
+| [3894-traffic-signal-color](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 | [3925-concatenate-array-with-reverse](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3925-concatenate-array-with-reverse/) | Easy |
 ## Geometry
 | Problem Name | Difficulty |
@@ -316,6 +318,7 @@
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
 | [3794-reverse-string-prefix](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3794-reverse-string-prefix/) | Easy |
 | [3863-minimum-operations-to-sort-a-string](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3863-minimum-operations-to-sort-a-string/) | Medium |
+| [3894-traffic-signal-color](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3894-traffic-signal-color/) | Easy |
 ## Binary Search
 | Problem Name | Difficulty |
 | ------- | ------- |
