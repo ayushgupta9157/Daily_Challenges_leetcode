@@ -87,6 +87,7 @@
 | [1823-find-the-winner-of-the-circular-game](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1823-find-the-winner-of-the-circular-game/) | Medium |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1944-number-of-visible-people-in-a-queue/) | Hard |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2073-time-needed-to-buy-tickets](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2073-time-needed-to-buy-tickets/) | Easy |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2089-find-target-indices-after-sorting-array/) | Easy |
 | [2104-sum-of-subarray-ranges](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2104-sum-of-subarray-ranges/) | Medium |
@@ -238,6 +239,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/0560-subarray-sum-equals-k/) | Medium |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2295-replace-elements-in-an-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2295-replace-elements-in-an-array/) | Medium |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2913-subarrays-distinct-element-sum-of-squares-i/) | Easy |
 | [3289-the-two-sneaky-numbers-of-digitville](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3289-the-two-sneaky-numbers-of-digitville/) | Easy |
@@ -312,6 +314,7 @@
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1961-check-if-string-is-a-prefix-of-array/) | Easy |
 | [2000-reverse-prefix-of-word](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2000-reverse-prefix-of-word/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
 | [3258-count-substrings-that-satisfy-k-constraint-i](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3258-count-substrings-that-satisfy-k-constraint-i/) | Easy |
@@ -370,6 +373,7 @@
 | [0169-majority-element](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/0169-majority-element/) | Easy |
 | [1684-count-the-number-of-consistent-strings](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1684-count-the-number-of-consistent-strings/) | Easy |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/1876-substrings-of-size-three-with-distinct-characters/) | Easy |
+| [2053-kth-distinct-string-in-an-array](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2053-kth-distinct-string-in-an-array/) | Easy |
 | [2529-maximum-count-of-positive-integer-and-negative-integer](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/2529-maximum-count-of-positive-integer-and-negative-integer/) | Easy |
 | [3541-find-most-frequent-vowel-and-consonant](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3541-find-most-frequent-vowel-and-consonant/) | Easy |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/ayushgupta9157/Daily_Challenges_leetcode/tree/main/3545-minimum-deletions-for-at-most-k-distinct-characters/) | Easy |
